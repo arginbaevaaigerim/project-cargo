@@ -10,7 +10,6 @@ const FooterWrapper = styled.footer`
 width: 1660px;
 height: 579px;
 top: 3347px;
-angle: 0 deg;
 opacity: 1;
 background: #6591F4B2;
 
