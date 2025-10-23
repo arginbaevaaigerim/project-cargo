@@ -50,7 +50,7 @@ const faqData = [
 
 const FAQSection = () => {
   return (
-    <Wrapper>
+    <Wrapper id="faqsection">
          <img src={photo} alt="Truck" />
         <Container>
       <Title>Популярные вопросы</Title>

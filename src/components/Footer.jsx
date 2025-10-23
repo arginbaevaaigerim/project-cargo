@@ -223,7 +223,7 @@ margin-top:-1px;
 `;
 const Footer = ({onScrollTop }) => {
   return (
-    <FooterWrapper>
+    <FooterWrapper id="footer">
       <Tecst>
         Приезжайте к нам в офис, и мы поможем определиться с выбором
       </Tecst>

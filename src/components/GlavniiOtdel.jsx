@@ -1,46 +1,63 @@
 import React from 'react';
 import styled from 'styled-components';
-import photo from "../assets/Group.png"
+import photo from "../assets/Group.png";
 
 const GlavniiWrapper = styled.footer`
-  display:flex;
+background-color: #f1f1f9;
+  display: flex;
   color: #fff;
   text-align: center;
   padding: 10px;
-  justify-content:space-between;
+  justify-content: space-between;
 `;
 
-const Container = styled.div`
-display:flex;
-width: 1230px;
-height: 24.12;
-top: 26px;
-left: 457px;
-opacity: 1;
+const NavLink = styled.a`
+  color:  #211D70;
+  text-decoration: none;
+  margin-left: 20px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+`;
+
+const NavLinkRed = styled.a`
+  color:  #211D70;
+  text-decoration: none;
+  margin-left: 20px;
+
+  &:hover {
+    text-decoration: underline;
+  }
 `;
 
 const Text = styled.p`
-width: 190px;
-height: 14.62;
-top: 27px;
-left: 594px;
-opacity: 1;
-color: #000000;
+  color:  #211D70;
+  margin-left: 430px;
+  font-weight: 500;
+
 `;
+
+const Container = styled.nav`
+  display: flex;
+  width: 1230px;
+  align-items: center;
+`;
+
 const GlavniiOtdel = () => {
   return (
     <GlavniiWrapper>
-      <img src={photo} alt='photo'/>
+      <img src={photo} alt='photo' />
       <Container>
-        <Text>Главная</Text>
-        <Text>О компании</Text>
-        <Text>Услуги</Text>
-        <Text>FAQ</Text>
-        <Text>Контакты</Text>
+        <NavLinkRed href="#header">Главная</NavLinkRed>
+        <NavLink href="#about">О компании</NavLink>
+        <NavLink href="#services">Услуги</NavLink>
+        <NavLink href= "#faqsection">FAQ</NavLink>
+        <NavLink href="#footer">Контакты</NavLink>
         <Text>+996 708 11-26-01</Text>
       </Container>
     </GlavniiWrapper>
   );
 };
 
-export default GlavniiOtdel ;
+export default GlavniiOtdel;

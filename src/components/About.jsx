@@ -104,7 +104,7 @@ margin-top:140px;
 `;
 const About = () => {
   return (
-    <AboutWrapper>
+    <AboutWrapper id="about">
        <img src={photo} alt="Truck" />
        <ContainerDliaTexta>
         <Container>

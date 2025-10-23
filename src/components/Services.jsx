@@ -65,7 +65,7 @@ const Card = styled.div`
 `;
 const Services = () => {
   return (
-    <ServicesWrapper>
+    <ServicesWrapper id="services">
       <Container>
         <img src={photo} alt="Truck" />
       </Container>

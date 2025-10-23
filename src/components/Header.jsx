@@ -114,7 +114,7 @@ const Images = styled.div`
 
 const Header = () => {
   return (
-    <HeaderWrapper>
+    <HeaderWrapper id="header" >
       
       <BackgraundContainer>
       </BackgraundContainer>
@@ -133,6 +133,7 @@ const Header = () => {
         <img src={samolet} alt="Plane" />
         <img src={poezd} alt="Train" />
       </Images>
+     
 
     </HeaderWrapper>
   );
